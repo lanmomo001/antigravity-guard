@@ -2,6 +2,8 @@
 
 # Antigravity Guard · Antigravity 守护
 
+**简体中文** · [English](./README.en.md)
+
 **专为 Antigravity 打造的极简纯黑 OLED 桌面悬浮守护面板**  
 自动检测通道可用性 · 地区受限无感切换节点 · 单文件 650 KB 秒开 · 支持在线热更新
 
@@ -13,6 +15,29 @@
 [立即下载最新版本（GitHub）](https://github.com/lanmomo001/antigravity-guard/releases/latest/download/AntigravityGuard.exe) · [国内镜像加速下载](https://ghfast.top/https://github.com/lanmomo001/antigravity-guard/releases/latest/download/AntigravityGuard.exe) · [查看更新日志](https://github.com/lanmomo001/antigravity-guard/releases)
 
 </div>
+
+---
+
+## 界面预览
+
+<div align="center">
+  <img src="./docs/images/hud-showcase.png" alt="Antigravity 守护 OLED 悬浮 HUD 预览" width="100%" />
+</div>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./docs/images/settings-display.png" alt="显示与外观设置" width="100%" /><br />
+      <sub><b>显示与外观</b> · 双形态切换、纯圆角胶囊 / 直角咬边与实时边距预览</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./docs/images/settings-proxy.png" alt="代理与订阅设置" width="100%" /><br />
+      <sub><b>代理与订阅</b> · 多客户端零配置识别、FlClash 多订阅下拉切换与进程联动</sub>
+    </td>
+  </tr>
+</table>
+
+> 悬浮 HUD 与深色设置中心的视觉语言和交互灵感参考自开源项目 [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open)，详见下方 [致谢与设计灵感](#致谢与设计灵感)。
 
 ---
 
@@ -29,12 +54,12 @@
 ### 1. 纯黑 OLED 悬浮 HUD · 零打扰丝滑交互
 - **双形态自由切换**：支持 **侧边光环胶囊**（默认，支持纯圆角胶囊 / 直角贴边，边距 `0–24 px` 逐像素可调）与 **顶部灵动岛**。
 - **磁吸轨道拖拽**：按住悬浮球或展开面板标题栏即可拖拽吸附到屏幕四条边（支持多显示器），沿边缘滑动不翻转、不误触。
-- **收起态实时状态**：默认不展开即可直观看到当前节点简称、实时延迟（绿/黄/红自动着色）与可用节点数量；悬停或点击丝滑展开完整面板（固定画布 + Win32 区域穿透，零抖动）。
+- **收起态实时状态**：默认不展开即可直观看到当前节点简称、实时延迟（绿 / 黄 / 红自动着色）与可用节点数量；悬停或点击丝滑展开完整面板（固定画布 + Win32 区域穿透，零抖动）。
 - **24 轮守护心跳 & 可用节点列表**：可视化展示近期巡检记录与正常率，展开面板即可一键并发测速并点击切换任意可用节点。
 
 ### 2. 零配置多客户端识别 · 独立内核隔离托管
 - **自动发现本机代理配置**：自动扫描并支持 **FlClash**（完整扫描 `profiles` 多份订阅并支持下拉一键切换）、**Nano**、**Clash Verge Rev**、**Clash Verge**、**Mihomo Party**、**Clash Nyanpasu**、**Clash for Windows**，也支持直接粘贴 Clash 订阅链接、导入本地 `.yaml` 或监测现有代理端口。
-- **全面兼容现代 Clash YAML 格式**：内置缩进感知解析器，完美兼容顶格 `- `、字段按字母排序（如 VLESS/Reality `client-fingerprint` 在 `name` 之前）以及流式/块式混排配置。
+- **全面兼容现代 Clash YAML 格式**：内置缩进感知解析器，完美兼容顶格 `- `、字段按字母排序（如 VLESS / Reality `client-fingerprint` 在 `name` 之前）以及流式 / 块式混排配置。
 - **独立 `mihomo` 内核托管（`:7899`）**：与系统代理和其他软件完全隔离，不污染全局网络；新电脑若无本地内核，可自动拉取轻量引擎或直接用导出的含引擎便携包离线运行。
 
 ### 3. 智能守护巡检 & Antigravity 进程联动
@@ -95,6 +120,13 @@ Antigravity 守护在 `127.0.0.1:7899` 运行独立托管内核，只有将 Anti
 可以。内置更新器会自动按 **国内加速镜像 (`ghfast.top` → `gh-proxy.com`) → GitHub 直连 → 本地守护代理** 顺序尝试，下载后校验 `SHA-256` 哈希再执行原子替换，安全可靠。
 
 </details>
+
+---
+
+## 致谢与设计灵感
+
+- **[jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open)**：本项目的纯黑 OLED 悬浮 HUD 视觉设计、灵动岛 / 边缘胶囊双形态、Windows 固定画布零抖动展开思路以及深色 Apple 风格设置中心布局均参考并致敬了 `agent-hud-open`，特此鸣谢原作者的精彩设计与开源分享！
+- **[MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)**：提供稳定高效的轻量代理内核引擎。
 
 ---
 
